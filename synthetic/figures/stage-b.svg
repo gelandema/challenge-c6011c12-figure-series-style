@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="640" viewBox="0 0 360 640">
+  <defs><marker id="arrow-stream" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#333333"/></marker></defs>
+  <rect id="background" x="0" y="0" width="360" height="640" fill="#FFFFFF"/>
+  <text id="title" data-style-role="title" x="20" y="34" font-family="Arial Narrow" font-size="27" fill="#0000CC">Series B: <tspan font-family="Courier New">portrait sequence</tspan></text>
+  <g id="process-nodes">
+    <rect id="feed" data-node="feed" data-style-role="node" x="110" y="80" width="140" height="74" rx="5" fill="#F0E442" stroke="#F0E442" stroke-width="7"/>
+    <rect id="unit" data-node="reactor" data-style-role="node" x="110" y="280" width="140" height="74" rx="5" fill="#CC79A7" stroke="#009E73" stroke-width="3"/>
+    <rect id="product" data-node="product" data-style-role="node" x="110" y="480" width="140" height="74" rx="5" fill="#56B4E9" stroke="#D55E00" stroke-width="2"/>
+  </g>
+  <g id="streams">
+    <path id="s1" data-connector="stream" data-style-role="connector" d="M180 154 V280" fill="none" stroke="#D55E00" stroke-width="8" marker-end="url(#arrow-stream)"/>
+    <path id="s2" data-connector="stream" data-style-role="connector" d="M180 354 V480" fill="none" stroke="#CC79A7" stroke-width="2" marker-end="url(#arrow-stream)"/>
+  </g>
+  <text id="feed-label" data-style-role="label" x="180" y="122" text-anchor="middle" font-family="Courier New" font-size="11">Feed <tspan font-family="Comic Sans MS">C</tspan></text>
+  <text id="unit-label" data-style-role="label" x="180" y="322" text-anchor="middle" font-family="Times New Roman" font-size="21">R-101</text>
+  <text id="product-label" data-style-role="label" x="180" y="522" text-anchor="middle" font-family="Impact" font-size="13">Product <tspan>D</tspan></text>
+  <g id="reactor-icon" data-asset-slot="reactor-icon" transform="translate(148 366)"></g>
+</svg>

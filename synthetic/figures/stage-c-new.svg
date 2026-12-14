@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs><marker id="arrow-stream" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#333333"/></marker></defs>
+  <rect id="background" x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <text id="title" data-style-role="title" x="28" y="38" font-family="Verdana" font-size="25" fill="#7F7F7F">Added C: <tspan font-family="Georgia" font-size="22">relief path</tspan></text>
+  <rect id="feed" data-node="feed" data-style-role="node" x="60" y="160" width="150" height="90" rx="5" fill="#000000" stroke="#CC79A7" stroke-width="1"/>
+  <rect id="unit" data-node="reactor" data-style-role="node" x="325" y="160" width="150" height="90" rx="5" fill="#E69F00" stroke="#56B4E9" stroke-width="9"/>
+  <rect id="product" data-node="product" data-style-role="node" x="590" y="160" width="150" height="90" rx="5" fill="#009E73" stroke="#000000" stroke-width="4"/>
+  <path id="s1" data-connector="stream" data-style-role="connector" d="M210 205 H325" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow-stream)"/>
+  <path id="s2" data-connector="stream" data-style-role="connector" d="M475 205 H590" fill="none" stroke="#F0E442" stroke-width="5" marker-end="url(#arrow-stream)"/>
+  <text id="feed-label" data-style-role="label" x="135" y="211" text-anchor="middle" font-family="Impact" font-size="20">Feed <tspan>E</tspan></text>
+  <text id="unit-label" data-style-role="label" x="400" y="211" text-anchor="middle" font-family="Courier New" font-size="10">R-101</text>
+  <text id="product-label" data-style-role="label" x="665" y="211" text-anchor="middle" font-family="Times New Roman" font-size="15">Product <tspan font-family="Verdana">F</tspan></text>
+  <g id="reactor-icon" data-asset-slot="reactor-icon" transform="translate(368 268)"></g>
+</svg>

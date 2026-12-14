@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <marker id="arrow-stream" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#333333"/></marker>
+  </defs>
+  <rect id="background" x="0" y="0" width="640" height="360" fill="#FFFFFF"/>
+  <text id="title" class="old-title" data-style-role="title" x="24" y="32" font-family="Times New Roman" font-size="24" fill="#FF0000">Series A: <tspan font-family="Comic Sans MS" font-size="19">reactor train</tspan></text>
+  <g id="process-nodes">
+    <rect id="feed" data-node="feed" data-style-role="node" class="redbox" x="40" y="100" width="120" height="70" rx="5" fill="#E69F00" stroke="#AA0000" stroke-width="5"/>
+    <rect id="unit" data-node="reactor" data-style-role="node" class="bluebox" x="260" y="100" width="120" height="70" rx="5" fill="#009E73" stroke="#111111" stroke-width="1"/>
+    <rect id="product" data-node="product" data-style-role="node" class="redbox" x="480" y="100" width="120" height="70" rx="5" fill="#CC79A7" stroke="#AA0000" stroke-width="4"/>
+  </g>
+  <g id="streams">
+    <path id="s1" data-connector="stream" data-style-role="connector" class="thin" d="M160 135 H260" fill="none" stroke="#56B4E9" stroke-width="1" marker-end="url(#arrow-stream)"/>
+    <path id="s2" data-connector="stream" data-style-role="connector" class="thick" d="M380 135 H480" fill="none" stroke="#009E73" stroke-width="6" marker-end="url(#arrow-stream)"/>
+  </g>
+  <g id="labels" fill="#000000">
+    <text id="feed-label" data-style-role="label" x="100" y="140" text-anchor="middle" font-family="Comic Sans MS" font-size="12">Feed <tspan font-family="Times New Roman" font-size="10">A</tspan></text>
+    <text id="unit-label" data-style-role="label" x="320" y="140" text-anchor="middle" font-family="Georgia" font-size="18" style="font-family: Georgia; fill: #FF0000; font-weight: bold">R-101</text>
+    <text id="product-label" data-style-role="label" x="540" y="140" text-anchor="middle" font-family="Tahoma" font-size="14">Product <tspan>B</tspan></text>
+  </g>
+  <g id="reactor-icon" data-asset-slot="reactor-icon" transform="translate(288 182)"></g>
+</svg>

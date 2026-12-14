@@ -1,0 +1,39 @@
+{
+  "case_id": "synthetic-series",
+  "series_id": "reactor-series",
+  "base_dir": "..",
+  "export": {"preview_required": true},
+  "assets": {
+    "reactor": {
+      "path": "synthetic/assets/reactor.svg",
+      "stages": ["reactor"],
+      "expected_per_figure": 1,
+      "expected_total": 3
+    }
+  },
+  "style": {
+    "allowed_attributes": ["fill", "stroke", "stroke-width", "font-family", "font-size", "class", "marker-end"],
+    "palette": ["#FFFFFF", "#000000", "#111111", "#333333", "#0072B2", "#D55E00", "#56B4E9"],
+    "fonts": ["Arial, Helvetica, sans-serif"],
+    "font_sizes": ["16px", "20px"],
+    "stroke_widths": ["2", "2.5"],
+    "rules": [
+      {"selector": "text", "attributes": {"font-family": "Arial, Helvetica, sans-serif", "font-size": "16px", "fill": "#111111"}},
+      {"selector": "tspan", "attributes": {"font-family": "Arial, Helvetica, sans-serif", "font-size": "16px", "fill": "#111111"}},
+      {"selector": "[data-style-role=title]", "attributes": {"font-size": "20px"}},
+      {"selector": "[data-style-role=node]", "attributes": {"fill": "#0072B2", "stroke": "#333333", "stroke-width": "2", "class": "unified-node"}},
+      {"selector": "[data-style-role=connector]", "attributes": {"fill": "none", "stroke": "#333333", "stroke-width": "2.5", "class": "unified-connector", "marker-end": "url(#arrow-stream)"}}
+    ]
+  },
+  "figures": [
+    {"id": "stage-a", "stage": "reactor", "source": "synthetic/figures/stage-a.svg", "operation": "restyle", "placements": [{"slot": "reactor-icon", "asset_id": "reactor"}]},
+    {"id": "stage-b", "stage": "reactor", "source": "synthetic/figures/stage-b.svg", "operation": "restyle", "placements": [{"slot": "reactor-icon", "asset_id": "reactor"}]},
+    {"id": "stage-c-new", "stage": "reactor", "source": "synthetic/figures/stage-c-new.svg", "operation": "add", "reuse_style_from": "stage-a", "placements": [{"slot": "reactor-icon", "asset_id": "reactor"}]}
+  ],
+  "result_fields": {
+    "unified_svgs": ["unified/stage-a.svg", "unified/stage-b.svg", "unified/stage-c-new.svg"],
+    "png_previews": ["previews/stage-a.png", "previews/stage-b.png", "previews/stage-c-new.png"],
+    "asset_map": "asset-map.json",
+    "style_config": "style.json"
+  }
+}
